@@ -4,23 +4,11 @@
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:VetWPF"
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
-        <Grid Background="#B7C5C4"/>
-        <Grid>
-            <Grid.RowDefinitions>
-                <RowDefinition Height="0.7*" />
-                <RowDefinition Height="*"/>
-                <RowDefinition Height="*"/>
-            </Grid.RowDefinitions>
-        </Grid> 
-        <Image Margin="270,79,65,0" Source="/Screenshot 2026-11-27 113926.png" Stretch="Fill"/>
-        <Image Margin="-165,104,560,0" Source="/פוטו.png" Stretch="Fill"/>
-        <Image Margin="-465,104,784,-54" Source="/פוטו2.png" Stretch="Fill"/>
-        <Image Margin="-270,104,800,10" Source="/piyi4.png" Stretch="Fill"/>
-        <Image Margin="-380,136,930,0" Source="/puyu3.png" Stretch="Fill"/>
-        <TextBlock Grid.Row="0" Text="Welcome to our veterinary clinic" FontSize="35" HorizontalAlignment="Center"/>
-
+        <Frame x:Name="mainFrame" Source="Home.xaml"/>
     </Grid>
+    
 </Window>
