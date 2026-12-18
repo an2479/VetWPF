@@ -41,44 +41,29 @@ namespace VetWPF
             PersonTbl p= perl.Find(x=> x.Tel == phonetxt.Text && x.Email == emailtxt.Text);
             if(p==null)
             {
-                err.Visibility = Visibility.Visible;//כעקרון ישאר, אז לעשות משהו עם NAVIGATE או שכשמנסים שוב שיעלם וזההה
-                            //יש את אותו הדבר גם בAPI אז מה הפואנטה שפה ושם אותו הדבר?? למחוק???
+                /*err.Visibility = Visibility.Visible;*///כעקרון ישאר, אז לעשות משהו עם NAVIGATE או שכשמנסים שוב שיעלם וזההה
+                                                        //יש את אותו הדבר גם בAPI אז מה הפואנטה שפה ושם אותו הדבר?? למחוק???
+                                                        //אם לא שיניתי בסוף אז למחוק גם את השם וזה במסך של הWPF
+                MessageBox.Show("Account doesn't exist");
             }
             else
             {
-
+                MessageBox.Show("Logged in");
             }
         }
-            
-            
-            
-            
-            
-            //if(phonetxt.Text==null||=="null")
-            //{
-            //    MessageBox.Show("Please fill all fields!");
-            //}
-            //else
-            //{
-            //    PersonTbl person = new PersonTbl();
 
-            //    person.Tel = phonetxt.Text;
-            //    person.Email = emailtxt.Text;
+        private void Register(object sender, RoutedEventArgs e)
+        {
+            //MainWindow home = new MainWindow();
+            //home.Show();
+            //Window.GetWindow(this).Close();
+            //MainWindow mainWindow = (MainWindow)Application.Current.MainWindow;
 
-               
+            //MainWindow.MainFrame.Navigate(new Register());
 
-            //    HttpResponseMessage response =  Apiservice.Login(person);
+            MainWindow main = (MainWindow)Application.Current.MainWindow;
 
-            //    if (response.IsSuccessStatusCode)
-            //    {
-            //        MessageBox.Show("Successful login");
-            //    }
-            //    else
-            //    {
-            //        MessageBox.Show("User not found");
-            //    }
-            //}
-
-        //}
+            main.MainFrame.Navigate(new Register());
+        }
     }
 }

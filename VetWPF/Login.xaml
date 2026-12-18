@@ -7,7 +7,9 @@
       mc:Ignorable="d" 
       d:DesignHeight="450" d:DesignWidth="800"
       Title="Login">
-
+    <!--/*err.Visibility = Visibility.Visible;*///כעקרון ישאר, אז לעשות משהו עם NAVIGATE או שכשמנסים שוב שיעלם וזההה
+                                        //יש את אותו הדבר גם בAPI אז מה הפואנטה שפה ושם אותו הדבר?? למחוק???
+                                        //אם לא שיניתי בסוף אז למחוק גם את השם וזה במסך של הWPF-->
     <!--<Grid Background="#B7C5C4">
         <Grid.RowDefinitions>
             <RowDefinition Height="*"/>
@@ -39,7 +41,7 @@
                         HorizontalAlignment="Center"
                         VerticalAlignment="Center">
                 <Button Content="Home" Width="100" Foreground="Black" Background="Transparent" BorderBrush="Transparent"/>
-                <Button Content="Sign up" Foreground="Black" Width="100" Background="Transparent" BorderBrush="Transparent"/>
+                <Button Content="Register" Foreground="Black" Width="100" Background="Transparent" BorderBrush="Transparent"/>
                 <Button Content="The clinic" Width="100" Background="Transparent" BorderBrush="Transparent"/>
                 <Button Content="AI" Width="100" Background="Transparent" BorderBrush="Transparent"/>
             </StackPanel>
@@ -53,14 +55,14 @@
                     <TextBlock Text="Log in to your account" FontSize="16" HorizontalAlignment="Center" Foreground="Gray" Margin="0,0,0,15"/>
 
                     <TextBlock Text="Phone number" FontSize="16" Margin="0,0,0,5"/>
-                    <TextBox x:Name="phonetxt" Height="38" FontSize="16" Margin="0,0,0,20" />
+                    <TextBox x:Name="phonetxt" Height="35" FontSize="16" Margin="0,0,0,20" />
 
                     <TextBlock Text="Email" FontSize="16" Margin="0,0,0,5"/>
-                    <TextBox x:Name="emailtxt" Height="38" FontSize="16" Margin="0,0,0,20"/>
+                    <TextBox x:Name="emailtxt" Height="35" FontSize="16" Margin="0,0,0,20"/>
 
                     <Button Content="LOGIN" Click="Log_in" Height="45" Background="#B7C5C4"  FontWeight="Bold" FontSize="16" BorderBrush="Transparent" Cursor="Hand"/>
                     <TextBlock Text="errrrrrr" Visibility="Collapsed" x:Name="err"/>
-                    <TextBlock Text="Don't have an account? Register!" FontSize="14" HorizontalAlignment="Center" Margin="0,25,0,0"/>
+                    <Button Content="Don't have an account? Click here!" Click="Register" BorderBrush="Gray" BorderThickness="0.7" Foreground="Gray" Background="Transparent" FontSize="14" HorizontalAlignment="Center" Margin="0,25,0,0"/>
                 </StackPanel>
             </Border>
         </Grid>

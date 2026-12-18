@@ -8,7 +8,8 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
-        <Frame x:Name="mainFrame" Source="Home.xaml"/>
+        <!--<Frame x:Name="r" Source="Login.xaml"/>-->
+        <Frame x:Name="MainFrame" NavigationUIVisibility="Hidden"/>
     </Grid>
     
 </Window>

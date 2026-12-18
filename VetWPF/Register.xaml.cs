@@ -28,6 +28,32 @@ namespace VetWPF
         private void Register_Click(object sender, RoutedEventArgs e)
         {
             MessageBox.Show("hi");
+            //if(phonetxt.Text==null||=="null")
+            //{
+            //    MessageBox.Show("Please fill all fields!");
+            //}
+            //else
+            //{
+            //    PersonTbl person = new PersonTbl();
+
+            //    person.Tel = phonetxt.Text;
+            //    person.Email = emailtxt.Text;
+
+
+
+            //    HttpResponseMessage response =  Apiservice.Login(person);
+
+            //    if (response.IsSuccessStatusCode)
+            //    {
+            //        MessageBox.Show("Successful login");
+            //    }
+            //    else
+            //    {
+            //        MessageBox.Show("User not found");
+            //    }
+            //}
+
+            //}
         }
     }
 }
