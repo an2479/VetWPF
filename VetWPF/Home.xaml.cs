@@ -25,6 +25,11 @@ namespace VetWPF
             InitializeComponent();
         }
 
-        
+        private void Register(object sender, RoutedEventArgs e)
+        {
+            MainWindow main = (MainWindow)Application.Current.MainWindow;
+
+            main.MainFrame.Navigate(new Register());
+        }
     }
 }

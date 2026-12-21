@@ -9,6 +9,10 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <None Remove="Screenshot 2026-12-21 142414.png" />
+  </ItemGroup>
+
+  <ItemGroup>
     <PackageReference Include="MaterialDesignThemes" Version="5.4.0" />
     <PackageReference Include="System.Net.Http.Json" Version="8.0.1" />
   </ItemGroup>
@@ -20,6 +24,10 @@
     <Reference Include="Model">
       <HintPath>..\..\..\..\Desktop\Vet4\ApiInterface\bin\Debug\net8.0\Model.dll</HintPath>
     </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Screenshot 2026-12-21 142414.png" />
   </ItemGroup>
 
 </Project>

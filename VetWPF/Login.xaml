@@ -29,7 +29,7 @@
         <TextBox Text="Login" FontWeight="Bold" FontSize="40" VerticalAlignment="Center" HorizontalAlignment="Center"/>
         <TextBox Text="Don't have an account? Register" Grid.Row="3" FontSize="20" VerticalAlignment="Center" HorizontalAlignment="Center"/>
     </Grid>-->
-    <Grid Background="#B7C5C4">
+    <!--<Grid Background="#B7C5C4">
 
         <Grid.RowDefinitions>
             <RowDefinition Height="60"/>
@@ -66,5 +66,162 @@
                 </StackPanel>
             </Border>
         </Grid>
+    </Grid>
+</Page>-->
+    <Grid Background="#E8EFEC">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="55"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="28"/>
+        </Grid.RowDefinitions>
+
+        <!-- NAVIGATION -->
+        <Grid Grid.Row="0" Background="White">
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+
+            <TextBlock Text="♡  VET CLINIC"
+                       VerticalAlignment="Center"
+                       Margin="25,0"
+                       FontSize="18"
+                       FontWeight="Bold"
+                       Foreground="#52736B"/>
+
+            <StackPanel Grid.Column="1"
+                        Orientation="Horizontal"
+                        VerticalAlignment="Center"
+                        Margin="0,0,15,0">
+
+                <Button Content="Home" Width="75"
+                        Background="Transparent"
+                        Foreground="#405451"
+                        BorderThickness="0"/>
+
+                <Button Content="Register" Width="75"
+                        Background="Transparent"
+                        Foreground="#405451"
+                        BorderThickness="0"/>
+
+                <Button Content="The clinic" Width="90"
+                        Background="Transparent"
+                        Foreground="#405451"
+                        BorderThickness="0"/>
+
+                <Button Content="AI" Width="55"
+                        Background="Transparent"
+                        Foreground="#405451"
+                        BorderThickness="0"/>
+
+            </StackPanel>
+        </Grid>
+
+        <!-- MAIN CONTENT -->
+        <Grid Grid.Row="1" Margin="25,12">
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="1.1*"/>
+                <ColumnDefinition Width="0.9*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- LOGIN CARD -->
+            <Border Grid.Column="0"
+                    Background="White"
+                    CornerRadius="16"
+                    Padding="25"
+                    Margin="5,0,10,0"
+                    VerticalAlignment="Center">
+
+                <StackPanel>
+
+                    <TextBlock Text="WELCOME BACK"
+                               FontSize="11"
+                               FontWeight="Bold"
+                               Foreground="#78958C"
+                               Margin="0,0,0,6"/>
+
+                    <TextBlock Text="Hello again!"
+                               FontSize="29"
+                               FontWeight="Bold"
+                               Foreground="#354D47"/>
+
+                    <TextBlock Text="Log in to continue to your account."
+                               FontSize="12"
+                               Foreground="#84938E"
+                               Margin="0,5,0,20"/>
+
+                    <TextBlock Text="Phone number"
+                               FontSize="12"
+                               FontWeight="SemiBold"
+                               Foreground="#405451"
+                               Margin="0,0,0,5"/>
+
+                    <TextBox x:Name="phonetxt"
+                             Height="35"
+                             FontSize="13"
+                             Padding="8,6"
+                             Background="#F4F7F5"
+                             BorderBrush="#DCE6E1"
+                             Margin="0,0,0,13"/>
+
+                    <TextBlock Text="Email address"
+                               FontSize="12"
+                               FontWeight="SemiBold"
+                               Foreground="#405451"
+                               Margin="0,0,0,5"/>
+
+                    <TextBox x:Name="emailtxt"
+                             Height="35"
+                             FontSize="13"
+                             Padding="8,6"
+                             Background="#F4F7F5"
+                             BorderBrush="#DCE6E1"
+                             Margin="0,0,0,16"/>
+
+                    <Button Content="LOG IN  →"
+                            Click="Log_in"
+                            Height="38"
+                            Background="#78958C"
+                            Foreground="White"
+                            FontWeight="Bold"
+                            FontSize="13"
+                            BorderThickness="0"
+                            Cursor="Hand"/>
+
+                </StackPanel>
+            </Border>
+
+            <!-- DECORATIVE SIDE -->
+            <Border Grid.Column="1"
+                    Background="White"
+                    CornerRadius="16"
+                    Margin="10,0,5,0"
+                    Padding="15"
+                    VerticalAlignment="Center">
+
+                <Image Source="/Screenshot 2026-12-21 142414.png" Stretch="Uniform"/>
+
+            </Border>
+
+        </Grid>
+
+        <!-- FOOTER -->
+        <Border Grid.Row="2"
+                Background="#52736B">
+
+            <Button Content="Don't have an account? Click here to Register!"
+                       Click="Register"
+                       Foreground="White"
+                    Background="#52736B"
+                       FontSize="12"
+                    
+                       HorizontalAlignment="Center"
+                       VerticalAlignment="Center"/>
+
+        </Border>
+
     </Grid>
 </Page>

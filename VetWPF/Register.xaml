@@ -8,7 +8,7 @@
       d:DesignHeight="450" d:DesignWidth="800"
       Title="Register">
 
-    <Page.Resources>
+    <!--<Page.Resources>
         <Style TargetType="{x:Type ScrollBar}">
             <Setter Property="Background" Value="White"/>
             <Setter Property="Width" Value="16"/>
@@ -74,5 +74,290 @@
             </Border>
         </ScrollViewer>
         
+    </Grid>
+</Page>-->
+    <Grid Background="#E8EFEC">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="55"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="28"/>
+        </Grid.RowDefinitions>
+
+        <!-- NAVIGATION -->
+        <Grid Grid.Row="0" Background="White">
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+
+            <TextBlock Text="♡  VET CLINIC"
+                       VerticalAlignment="Center"
+                       Margin="25,0"
+                       FontSize="18"
+                       FontWeight="Bold"
+                       Foreground="#52736B"/>
+
+            <StackPanel Grid.Column="1"
+                        Orientation="Horizontal"
+                        VerticalAlignment="Center"
+                        Margin="0,0,15,0">
+
+                <Button Content="Home" Width="75"
+                        Background="Transparent"
+                        Foreground="#405451"
+                        BorderThickness="0"/>
+
+                <Button Content="Register" Width="75"
+                        Background="Transparent"
+                        Foreground="#405451"
+                        BorderThickness="0"/>
+
+                <Button Content="The clinic" Width="90"
+                        Background="Transparent"
+                        Foreground="#405451"
+                        BorderThickness="0"/>
+
+                <Button Content="AI" Width="55"
+                        Background="Transparent"
+                        Foreground="#405451"
+                        BorderThickness="0"/>
+
+            </StackPanel>
+        </Grid>
+
+        <!-- MAIN CONTENT -->
+        <Grid Grid.Row="1" Margin="25,10">
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="1.2*"/>
+                <ColumnDefinition Width="0.8*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- REGISTER FORM -->
+            <Border Grid.Column="0"
+                    Background="White"
+                    CornerRadius="16"
+                    Padding="22"
+                    Margin="5,0,10,0"
+                    VerticalAlignment="Center">
+
+                <StackPanel>
+
+                    <TextBlock Text="CREATE YOUR ACCOUNT"
+                               FontSize="11"
+                               FontWeight="Bold"
+                               Foreground="#78958C"
+                               Margin="0,0,0,5"/>
+
+                    <TextBlock Text="Join our clinic!"
+                               FontSize="26"
+                               FontWeight="Bold"
+                               Foreground="#354D47"/>
+
+                    <TextBlock Text="We are happy to have you with us."
+                               FontSize="12"
+                               Foreground="#84938E"
+                               Margin="0,4,0,15"/>
+
+                    <!-- TWO COLUMN FORM -->
+                    <Grid>
+
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+
+                        <!-- FIRST NAME -->
+                        <StackPanel Grid.Row="0"
+                                    Grid.Column="0"
+                                    Margin="0,0,8,10">
+
+                            <TextBlock Text="First name"
+                                       FontSize="12"
+                                       FontWeight="SemiBold"
+                                       Foreground="#405451"
+                                       Margin="0,0,0,4"/>
+
+                            <TextBox x:Name="txtFirstName"
+                                     Height="33"
+                                     FontSize="13"
+                                     Padding="7,5"
+                                     Background="#F4F7F5"
+                                     BorderBrush="#DCE6E1"/>
+                        </StackPanel>
+
+                        <!-- FAMILY NAME -->
+                        <StackPanel Grid.Row="0"
+                                    Grid.Column="1"
+                                    Margin="8,0,0,10">
+
+                            <TextBlock Text="Family name"
+                                       FontSize="12"
+                                       FontWeight="SemiBold"
+                                       Foreground="#405451"
+                                       Margin="0,0,0,4"/>
+
+                            <TextBox x:Name="txtFamilyName"
+                                     Height="33"
+                                     FontSize="13"
+                                     Padding="7,5"
+                                     Background="#F4F7F5"
+                                     BorderBrush="#DCE6E1"/>
+                        </StackPanel>
+
+                        <!-- PHONE -->
+                        <StackPanel Grid.Row="1"
+                                    Grid.Column="0"
+                                    Margin="0,0,8,10">
+
+                            <TextBlock Text="Phone number"
+                                       FontSize="12"
+                                       FontWeight="SemiBold"
+                                       Foreground="#405451"
+                                       Margin="0,0,0,4"/>
+
+                            <TextBox x:Name="txtTel"
+                                     Height="33"
+                                     FontSize="13"
+                                     Padding="7,5"
+                                     Background="#F4F7F5"
+                                     BorderBrush="#DCE6E1"/>
+                        </StackPanel>
+
+                        <!-- EMAIL -->
+                        <StackPanel Grid.Row="1"
+                                    Grid.Column="1"
+                                    Margin="8,0,0,10">
+
+                            <TextBlock Text="Email"
+                                       FontSize="12"
+                                       FontWeight="SemiBold"
+                                       Foreground="#405451"
+                                       Margin="0,0,0,4"/>
+
+                            <TextBox x:Name="txtEmail"
+                                     Height="33"
+                                     FontSize="13"
+                                     Padding="7,5"
+                                     Background="#F4F7F5"
+                                     BorderBrush="#DCE6E1"/>
+                        </StackPanel>
+
+                        <!-- CITY -->
+                        <StackPanel Grid.Row="2"
+                                    Grid.ColumnSpan="2">
+
+                            <TextBlock Text="City"
+                                       FontSize="12"
+                                       FontWeight="SemiBold"
+                                       Foreground="#405451"
+                                       Margin="0,0,0,4"/>
+
+                            <ComboBox x:Name="cmbCity"
+                                      Height="33"
+                                      FontSize="13"
+                                      Background="#F4F7F5"
+                                      BorderBrush="#DCE6E1"/>
+
+                        </StackPanel>
+
+                    </Grid>
+
+                    <!-- REGISTER BUTTON -->
+                    <Button Content="CREATE ACCOUNT  →"
+                            Click="Register_Click"
+                            Height="38"
+                            Margin="0,15,0,0"
+                            Background="#78958C"
+                            Foreground="White"
+                            FontWeight="Bold"
+                            FontSize="13"
+                            BorderThickness="0"
+                            Cursor="Hand"/>
+
+                    <!-- LOGIN LINK -->
+                    <TextBlock Text="Already have an account? Log in!"
+                               FontSize="12"
+                               Foreground="#52736B"
+                               HorizontalAlignment="Center"
+                               Margin="0,13,0,0"/>
+
+                </StackPanel>
+            </Border>
+
+            <!-- RIGHT DECORATIVE PANEL -->
+            <Border Grid.Column="1"
+                    Background="#DCE8E1"
+                    CornerRadius="16"
+                    Margin="10,0,5,0"
+                    Padding="15"
+                    VerticalAlignment="Center">
+
+                <Grid>
+
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <TextBlock Text="♡"
+                               FontSize="27"
+                               Foreground="#78958C"
+                               HorizontalAlignment="Center"/>
+
+                    <Image Grid.Row="1"
+                           Source="/פפפ.png"
+                           Stretch="Uniform"
+                           HorizontalAlignment="Center"
+                           VerticalAlignment="Center"
+                           MaxHeight="190"
+                           Margin="0,5"/>
+
+                    <StackPanel Grid.Row="2"
+                                Margin="0,5">
+
+                        <TextBlock Text="Welcome to our family!"
+                                   FontSize="19"
+                                   FontWeight="Bold"
+                                   Foreground="#354D47"
+                                   TextAlignment="Center"
+                                   TextWrapping="Wrap"/>
+
+                        <TextBlock Text="A happy pet starts with loving care. We're here to make every visit special."
+                                   FontSize="12"
+                                   Foreground="#71827C"
+                                   TextAlignment="Center"
+                                   TextWrapping="Wrap"
+                                   Margin="5,6,5,0"/>
+
+                    </StackPanel>
+
+                </Grid>
+
+            </Border>
+
+        </Grid>
+
+        <!-- FOOTER -->
+        <Border Grid.Row="2"
+                Background="#52736B">
+
+            <TextBlock Text="VET CLINIC  |  Caring for every pet"
+                       Foreground="White"
+                       FontSize="10"
+                       HorizontalAlignment="Center"
+                       VerticalAlignment="Center"/>
+
+        </Border>
+
     </Grid>
 </Page>
