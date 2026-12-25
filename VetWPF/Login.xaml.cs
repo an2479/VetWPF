@@ -52,7 +52,6 @@ namespace VetWPF
     //}
 
 
-
     public partial class Login : Page
     {
         Apiservice service = new Apiservice();
@@ -63,9 +62,16 @@ namespace VetWPF
 
         private void Log_in(object sender, RoutedEventArgs e)
         {
-            if(phonetxt.Text==null||phonetxt.MaxLength!=10)
-                MessageBox.Show("I");
-            GetAllPersons();
+            if (phonetxt.Text==null||phonetxt.Text.Length != 10 || emailtxt.Text == null || !emailtxt.Text.Contains("@"))
+            {
+                MessageBox.Show("Please fill all fields");
+            }
+            
+            else
+            {
+                GetAllPersons();
+            }
+            
         }
         public async void GetAllPersons()
         {
@@ -78,6 +84,10 @@ namespace VetWPF
             else
             {
                 MessageBox.Show("Logged in");
+                MainWindow main = (MainWindow)Application.Current.MainWindow;
+                Home home = new Home();
+                home.FoundAccount();
+                main.MainFrame.Navigate(home);
             }
         }
 
@@ -86,6 +96,23 @@ namespace VetWPF
             MainWindow main = (MainWindow)Application.Current.MainWindow;
 
             main.MainFrame.Navigate(new Register());
+            
+        }
+
+        private void CheckPhone(object sender, RoutedEventArgs e)
+        {
+            if (phonetxt.Text == null || phonetxt.Text.Length != 10)
+                phonetxt.BorderBrush = new SolidColorBrush(Colors.Red);
+            else
+                phonetxt.BorderBrush = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#DCE6E1"));
+        }
+
+        private void CheckEmail(object sender, RoutedEventArgs e)
+        {
+            if (emailtxt.Text == null || !emailtxt.Text.Contains("@"))
+                emailtxt.BorderBrush = new SolidColorBrush(Colors.Red);
+            else
+                emailtxt.BorderBrush = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#DCE6E1"));
         }
     }
 }

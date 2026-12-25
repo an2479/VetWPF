@@ -27,8 +27,11 @@ namespace VetWPF
 
         private void Register_Click(object sender, RoutedEventArgs e)
         {
-            MessageBox.Show("hi");
-            //if(phonetxt.Text==null||=="null")
+            //bool valid = CheckField(firstNametxt) & CheckField(lastNametxt) &
+            //    CheckField(phonetxt) & CheckField(emailtxt) &
+            //    CheckField(citytxt) & CheckField(passwordtxt);
+
+            //if (!valid)
             //{
             //    MessageBox.Show("Please fill all fields!");
             //}
@@ -41,7 +44,7 @@ namespace VetWPF
 
 
 
-            //    HttpResponseMessage response =  Apiservice.Login(person);
+            //    HttpResponseMessage response = Apiservice.Login(person);
 
             //    if (response.IsSuccessStatusCode)
             //    {
@@ -53,7 +56,19 @@ namespace VetWPF
             //    }
             //}
 
-            //}
+        }
+
+        private bool CheckFisrtName(object sender, RoutedEventArgs e)
+        {
+            if (firstNametxt.Text == null || firstNametxt.Text.Length != 10)
+            {
+                firstNametxt.BorderBrush = new SolidColorBrush(Colors.Red);
+                return false;
+            }
+            else
+                firstNametxt.BorderBrush = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#DCE6E1"));
+            return true;
         }
     }
+    
 }

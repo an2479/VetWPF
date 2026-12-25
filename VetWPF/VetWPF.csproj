@@ -9,6 +9,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <None Remove="LAL.png" />
     <None Remove="Screenshot 2026-12-21 142414.png" />
   </ItemGroup>
 
@@ -27,6 +28,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <Resource Include="LAL.png" />
     <Resource Include="Screenshot 2026-12-21 142414.png" />
   </ItemGroup>
 

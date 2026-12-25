@@ -31,5 +31,11 @@ namespace VetWPF
 
             main.MainFrame.Navigate(new Register());
         }
+        public void FoundAccount()
+        {
+            buttonLogin.Visibility = Visibility.Hidden;
+            buttonRegister.Visibility = Visibility.Hidden;
+        }
+
     }
 }

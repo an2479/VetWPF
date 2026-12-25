@@ -165,7 +165,9 @@
                              Padding="8,6"
                              Background="#F4F7F5"
                              BorderBrush="#DCE6E1"
-                             Margin="0,0,0,13"/>
+                             Margin="0,0,0,13"
+                             LostFocus="CheckPhone"
+                             />
 
                     <TextBlock Text="Email address"
                                FontSize="12"
@@ -179,6 +181,7 @@
                              Padding="8,6"
                              Background="#F4F7F5"
                              BorderBrush="#DCE6E1"
+                             LostFocus="CheckEmail"
                              Margin="0,0,0,16"/>
 
                     <Button Content="LOG IN  →"
