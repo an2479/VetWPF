@@ -119,7 +119,7 @@
                                        Margin="0,0,0,4"/>
 
                             <TextBox x:Name="firstNametxt"
-                                     LostFocus="CheckFisrtName"
+                                     LostFocus="CheckFisrtNameLF"
                                      Height="33"
                                      FontSize="13"
                                      Padding="7,5"
@@ -139,7 +139,7 @@
                                        Margin="0,0,0,4"/>
 
                             <TextBox x:Name="familyNametxt"
-                                     LostFocus="CheckFamilyName"
+                                     LostFocus="CheckFamilyNameLF"
                                      Height="33"
                                      FontSize="13"
                                      Padding="7,5"
@@ -159,7 +159,7 @@
                                        Margin="0,0,0,4"/>
 
                             <TextBox x:Name="phonetxt"
-                                     LostFocus="CheckPhone"
+                                     LostFocus="CheckPhoneLF"
                                      Height="33"
                                      FontSize="13"
                                      Padding="7,5"
@@ -179,7 +179,7 @@
                                        Margin="0,0,0,4"/>
 
                             <TextBox x:Name="emailtxt"
-                                     LostFocus="CheckEmail"
+                                     LostFocus="CheckEmailLF"
                                      Height="33"
                                      FontSize="13"
                                      Padding="7,5"
@@ -198,11 +198,13 @@
                                        Margin="0,0,0,4"/>
 
                             <ComboBox x:Name="citytxt"
-                                      LostFocus="CheckCity"
+                                      LostFocus="CheckCityLF"
                                       Height="33"
                                       FontSize="13"
                                       Background="#F4F7F5"
-                                      BorderBrush="#DCE6E1"/>
+                                      BorderBrush="#DCE6E1">
+                               
+                            </ComboBox>
 
                         </StackPanel>
 

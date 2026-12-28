@@ -65,13 +65,11 @@ namespace VetWPF
             if (phonetxt.Text==null||phonetxt.Text.Length != 10 || emailtxt.Text == null || !emailtxt.Text.Contains("@"))
             {
                 MessageBox.Show("Please fill all fields");
-            }
-            
+            }            
             else
             {
                 GetAllPersons();
-            }
-            
+            }          
         }
         public async void GetAllPersons()
         {
@@ -99,7 +97,7 @@ namespace VetWPF
             
         }
 
-        private void CheckPhone(object sender, RoutedEventArgs e)
+        private void CheckPhoneLF(object sender, RoutedEventArgs e)
         {
             if (phonetxt.Text == null || phonetxt.Text.Length != 10)
                 phonetxt.BorderBrush = new SolidColorBrush(Colors.Red);
@@ -107,7 +105,7 @@ namespace VetWPF
                 phonetxt.BorderBrush = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#DCE6E1"));
         }
 
-        private void CheckEmail(object sender, RoutedEventArgs e)
+        private void CheckEmailLF(object sender, RoutedEventArgs e)
         {
             if (emailtxt.Text == null || !emailtxt.Text.Contains("@"))
                 emailtxt.BorderBrush = new SolidColorBrush(Colors.Red);
